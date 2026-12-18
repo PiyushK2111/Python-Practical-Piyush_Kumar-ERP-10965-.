@@ -98,40 +98,6 @@ Python-Programming-Assignment/
 └── README.md
 ```
 
-*Note: The folder and file names can be adjusted according to the actual repository structure.*
-
-## ⚙️ Installation and Setup
-
-Make sure Python is installed on your system.
-
-Install the required libraries:
-
-```bash
-pip install numpy pandas matplotlib
-```
-
-## ▶️ How to Run
-
-1. Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-2. Navigate to the repository:
-
-```bash
-cd Python-Programming-Assignment
-```
-
-3. Open the required unit folder.
-
-4. Run the Python program:
-
-```bash
-python Question-1.py
-```
-
 ## 📖 Learning Outcomes
 
 Through this assignment, I gained practical experience in:
